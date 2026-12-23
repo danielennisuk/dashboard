@@ -1,0 +1,14 @@
+# Data and secrets created at runtime
+private/db.sqlite*
+private/secret.key
+private/cache/background/*
+!private/cache/background/.gitkeep
+
+# Local files
+public/assets/sounds/*.mp3
+*.xpi
+*.zip
+*.log
+.claude/
+php.ini
+.user.ini
